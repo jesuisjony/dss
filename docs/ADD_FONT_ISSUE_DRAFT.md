@@ -1,6 +1,6 @@
 **Font Project Git Repo URL:**
 
-https://github.com/edyhvh/dss
+https://github.com/jesuisjony/dss
 
 **Super short description of the Font Family:**
 

@@ -10,7 +10,7 @@ fonts {
   filename: "Deadseascrolls-Regular.ttf"
   post_script_name: "Deadseascrolls-Regular"
   full_name: "Dead Sea Scrolls Regular"
-  copyright: "Copyright 2026 The Deadseascrolls Project Authors (Jhonny; Adi Greenberg) (https://github.com/edyhvh/dss)"
+  copyright: "Copyright 2026 The Deadseascrolls Project Authors (Jhonny; Adi Greenberg) (https://github.com/jesuisjony/dss)"
 }
 subsets: "hebrew"
 subsets: "latin"
